@@ -6,6 +6,6 @@ def comprar_zapatillas(cantidad):
         print("Error: No hay suficiente stock")
         return False
 
-    stock_zapatillas = stock_zapatillas - cantidad
+    stock_zapatillas = stock_zapatillas - 1  # BUG INTENCIONADO
     print(f"Compra exitosa. Quedan {stock_zapatillas} zapatillas.")
     return True
